@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @njwrites
 - 👀 I’m interested in Technical Writing 
-- 🌱 I’m currently learning Python, DevSecOps
+- 🌱 I’m currently learning Python, Swift
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 
